@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>[Athlete name] — ESS Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <span class="brand">ESS Academy</span>
+    <nav aria-label="Profile navigation">
+      <a class="primary-link" href="#highlights">Highlights</a>
+      <a href="#player-details">Profile</a>
+      <a href="#accomplishments">Accomplishments</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="athlete-name">
+      <p class="eyebrow">Student athlete profile</p>
+      <h1 id="athlete-name">[Approved athlete name]</h1>
+      <p class="intro">[Primary position] <span aria-hidden="true">·</span> [Graduation class if relevant]</p>
+    </section>
+
+    <section id="highlights" class="highlights" aria-labelledby="highlights-heading">
+      <div class="section-heading">
+        <h2 id="highlights-heading">Highlights</h2>
+        <p>[Season and reel duration]</p>
+      </div>
+      <figure class="reel">
+        <div class="video-placeholder">Featured highlight reel</div>
+        <!-- Replace the placeholder with an approved player. For a direct MP4:
+        <video controls playsinline preload="metadata" aria-label="Athlete soccer highlights">
+          <source src="highlights.mp4" type="video/mp4">
+        </video>
+        <figcaption><a href="highlights.mp4">Open highlight reel</a></figcaption>
+        Add an authorized poster and captions if available. For a YouTube embed:
+        <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Athlete soccer highlights" allowfullscreen></iframe>
+        <figcaption><a href="https://www.youtube.com/watch?v=VIDEO_ID">Watch on YouTube</a></figcaption>
+        -->
+      </figure>
+    </section>
+
+    <div class="profile-overview">
+      <section id="player-details" aria-labelledby="details-heading" class="facts-panel">
+        <h2 id="details-heading">Player details</h2>
+        <!-- Optional approved athlete portrait: <img class="athlete-portrait" src="portrait.jpg" alt="Athlete portrait"> -->
+        <dl class="facts">
+          <div><dt>Primary position</dt><dd>[Position]</dd></div>
+          <div><dt>Secondary position</dt><dd>[Position]</dd></div>
+          <div><dt>Preferred foot</dt><dd>[Foot]</dd></div>
+          <div><dt>Jersey number</dt><dd>[Number]</dd></div>
+          <div><dt>Height</dt><dd>[Approved height]</dd></div>
+          <div><dt>Team</dt><dd>[Team]</dd></div>
+          <!-- Add approved nationality, weight or goalkeeper laterality if relevant. -->
+        </dl>
+      </section>
+
+      <section class="stats-panel" aria-labelledby="stats-heading">
+        <div class="section-heading">
+          <h2 id="stats-heading">Season performance</h2>
+          <p>[Season and competition]</p>
+        </div>
+        <!-- Use verified cumulative figures and choose metrics relevant to the athlete's position. -->
+        <dl class="metrics">
+          <div><dt>Appearances</dt><dd>[Count]</dd></div>
+          <div><dt>Starts</dt><dd>[Count]</dd></div>
+          <div><dt>Goals</dt><dd>[Count]</dd></div>
+          <div><dt>Assists</dt><dd>[Count]</dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <div class="details">
+      <section class="about" aria-labelledby="style-heading">
+        <h2 id="style-heading">Playing characteristics</h2>
+        <p>[Approved summary of playing style and development over time.]</p>
+        <h3>Strengths</h3>
+        <ul class="strengths">
+          <li>[Verified strength]</li>
+          <li>[Verified strength]</li>
+          <li>[Verified strength]</li>
+        </ul>
+        <!-- Include development focus only when the coach and athlete approve public wording. -->
+        <h3>Development focus</h3>
+        <p>[Approved development priority.]</p>
+      </section>
+
+      <section id="accomplishments" class="achievements" aria-labelledby="accomplishments-heading">
+        <h2 id="accomplishments-heading">Accomplishments</h2>
+        <ul>
+          <li><span>[Year]</span> [Verified achievement]</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer><span>ESS Academy</span></footer>
+</body>
+</html>
